@@ -1,0 +1,5 @@
+payer,amount,participants
+Ana,240.00,Ana;Mihai;Ioana;Radu
+Mihai,85.50,Ana;Mihai;Ioana
+Ioana,60.00,Ioana;Radu
+Radu,32.00,Ana;Mihai;Ioana;Radu
